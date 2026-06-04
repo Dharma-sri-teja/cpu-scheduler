@@ -1,0 +1,12 @@
+# CPU Scheduler Simulator
+
+> Academic mini project that simulates priority-based preemptive CPU scheduling with starvation avoidance using the aging technique.
+
+## Pages
+
+- [Home](/): Overview of the project and its features.
+- [About](/about): Problem statement, objectives, modules, and technology.
+- [Processes](/processes): Manage process list (arrival, burst, priority).
+- [Simulation](/simulation): Run the preemptive scheduler and view the Gantt chart and metrics.
+- [Aging](/aging): Side-by-side comparison showing how aging prevents starvation.
+- [Results](/results): Performance comparison with and without aging.
